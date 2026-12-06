@@ -1,0 +1,15 @@
+{
+  "name": "beadi-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "beadi — E-commerce navideño de Hama Beads en 3 submódulos separados (backend, store, admin)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix store install && npm --prefix admin install",
+    "dev": "concurrently -n API,STORE,ADMIN -c red,green,yellow \"npm --prefix backend run dev\" \"npm --prefix store run dev\" \"npm --prefix admin run dev\"",
+    "build": "npm --prefix backend run build && npm --prefix store run build && npm --prefix admin run build",
+    "seed": "npm --prefix backend run seed"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

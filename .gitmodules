@@ -1,0 +1,9 @@
+﻿[submodule "backend"]
+	path = backend
+	url = https://github.com/Rodriguez-Workspace/beadi-backend.git
+[submodule "store"]
+	path = store
+	url = https://github.com/Rodriguez-Workspace/beadi-store.git
+[submodule "admin"]
+	path = admin
+	url = https://github.com/Rodriguez-Workspace/beadi-admin.git
